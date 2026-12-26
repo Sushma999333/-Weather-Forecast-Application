@@ -27,7 +27,15 @@ A web-based Weather Forecast Application built using Python, Django, Django REST
 \- Recent search history using browser local storage.
 
 \- Responsive user interface.
+## Application Screenshots
 
+### Current Weather
+
+![Weather Application](screenshots/weather-app.png)
+
+### Weather Forecast
+
+![5-Day Weather Forecast](screenshots/weather-forecast.png)
 
 
 \## Technologies Used
