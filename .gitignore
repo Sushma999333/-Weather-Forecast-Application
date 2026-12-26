@@ -1,0 +1,15 @@
+# API keys and environment variables
+.env
+.env.*
+
+# Python files
+__pycache__/
+*.py[cod]
+*.sqlite3
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE
+.vscode/
